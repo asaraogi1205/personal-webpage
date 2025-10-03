@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home · Akshat Saraogi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="wrap nav">
+    <div class="brand"><a href="index.html">Akshat Saraogi</a></div>
+    <nav class="menu" aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- MAIN -->
+<main class="main">
+  <section class="hero">
+    <div>
+      <h1>Hello! I’m Akshat 👋</h1>
+      <p class="lead">MSIS student at Indiana University. I like turning data into decisions and building clean, simple products.</p>
+      <p class="lead">Explore my <a href="projects.html">projects</a>, read my <a href="resume.html">resume</a>, or <a href="contact.html">get in touch</a>.</p>
+    </div>
+    <div>
+      <img src="images/me.jpeg" class="responsive" alt="Portrait of Akshat">
+    </div>
+  </section>
+
+  <section class="grid" style="margin-top:16px">
+    <article class="card">
+      <h2>What I’m good at</h2>
+      <p>SQL · Python · Tableau · Excel · Power BI · ERP · Agile ways of working.</p>
+    </article>
+    <article class="card">
+      <h2>Currently</h2>
+      <p>Studying MSIS at Kelley; exploring product & analytics projects and real estate analytics.</p>
+    </article>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div>© <span id="year"></span> Akshat Saraogi</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

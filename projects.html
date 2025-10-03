@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Akshat Saraogi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap nav">
+    <div class="brand"><a href="index.html">Akshat Saraogi</a></div>
+    <nav class="menu" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <section class="grid">
+
+    <!-- Project 1 -->
+    <article class="card">
+      <h2>Clinical Trial Buddy</h2>
+      <img src="images/project1.jpg" class="responsive" alt="Prototype of Clinical Trial Buddy app">
+      <p><strong>Type:</strong> Product Prototype · <strong>Focus:</strong> Healthcare / Research Technology</p>
+      <p>Clinical Trial Buddy is a prototype web app designed to improve how researchers recruit patients and manage trial compliance. The goal was to reduce inefficiencies, cut down on manual errors, and improve patient engagement through a clean, simple interface.</p>
+      <ul>
+        <li>Conducted user research and stakeholder interviews with trial managers to identify pain points in patient recruitment.</li>
+        <li>Designed wireframes and interactive prototypes to streamline patient search, eligibility checks, and compliance tracking.</li>
+        <li>Built a working demo that allowed researchers to filter patients, review labs, track device usage, and generate reports.</li>
+        <li>Reduced expected onboarding time for researchers by ~20% based on feedback from mock trials and usability testing.</li>
+      </ul>
+      <p><a href="https://github.com/ImanNavaie/clinictrail-buddy" target="_blank">GitHub Repo</a></p>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="card">
+      <h2>Trefis Stock Analysis – Apple (AAPL)</h2>
+      <img src="images/project2.jpg" class="responsive" alt="Apple stock analysis charts and visuals">
+      <p><strong>Type:</strong> Business Analyst Internship · <strong>Focus:</strong> Financial Data & Market Research</p>
+      <p>As part of my internship at Trefis, I conducted in-depth financial and strategic analysis on Apple Inc. (AAPL). The goal was to create insights that could guide investors and executives through valuation, forecasting, and market positioning decisions.</p>
+      <ul>
+        <li>Analyzed Apple’s revenue streams, profitability, and growth trends using SQL, Python, and Excel.</li>
+        <li>Standardized and validated 1,000+ financial data points across quarterly and annual reports.</li>
+        <li>Created interactive dashboards to model “what-if” scenarios on product sales and margins.</li>
+        <li>Presented findings that contributed to real-time decision-making and portfolio insights.</li>
+      </ul>
+      <p><a href="https://www.trefis.com/data/companies/AAPL" target="_blank">View Trefis Apple Analysis</a></p>
+    </article>
+
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="year"></span> Akshat Saraogi</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
